@@ -4,6 +4,13 @@ Senior Software Engineer & Cloud Architect based in Rosario, Argentina. Lead Dev
 
 I have 11+ years of experience designing and building complex applications and systems, from web platforms and APIs to the cloud infrastructure behind them.
 
+### About me
+
+- I enjoy architecture work: turning a business need into a system a team can build and maintain.
+- I mentor developers and care about clear code, reviews and tests.
+- Outside work, I build developer tools in Go and TypeScript, and small games in Rust with Bevy.
+- I use Linux and Neovim every day.
+
 ### What I work with
 
 - **Architecture:** serverless, API design, multi-tenant systems, RAG
@@ -16,8 +23,6 @@ I have 11+ years of experience designing and building complex applications and s
 
 - [**vuex-pinia-migration-tool**](https://github.com/fdbiondi/vuex-pinia-migration-tool) (Go): CLI that converts Vuex stores to Pinia.
 - [**reports-api-be**](https://github.com/fdbiondi/reports-api-be) (Rust): HTTP API with retry-safe writes, unified errors and concurrency tests.
-
-I also use personal projects to explore Rust, from CLI tools to games with Bevy.
 
 ### Contact
 
