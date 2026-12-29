@@ -1,30 +1,25 @@
 # Hi, I'm Federico Biondi
 
-Currently architecting multi-tenant edge computing platforms at Skillstery; stewarding Pollux LTDA as Lead Developer.
+Senior Software Engineer & Cloud Architect based in Rosario, Argentina. Lead Developer at [Pollux](https://github.com/polluxcoop), a software cooperative.
 
-> I am a **Senior Software Engineer & Cloud Architect** with 9+ years of experience designing and scaling complex distributed systems. I specialize in bridging the gap between business goals and technical execution through a product-centric approach.
+I have 11+ years of experience designing and building complex applications and systems, from web platforms and APIs to the cloud infrastructure behind them.
 
-### About me
-* Architecting cloud-native solutions and serverless environments (AWS, Cloudflare Workers).
-* Performance enthusiast, constantly exploring Rust-based CLI tools and engines like Bevy.
-* Daily Arch Linux user and advocate for development best practices.
-* Currently building SaaS platforms and automation solutions.
+### What I work with
 
-### Tech Stack & Tools
+- **Architecture:** serverless, API design, multi-tenant systems, RAG
+- **Cloud & DevOps:** AWS, Cloudflare Workers, Pulumi, Docker, GitHub Actions
+- **Backend:** TypeScript, Node.js, GraphQL, Python, PHP (Laravel, Symfony)
+- **Frontend:** React, Next.js, Vue.js, Nuxt.js, Angular, Tailwind CSS
+- **Data:** PostgreSQL, MySQL, SQL Server, Redis, Elasticsearch
 
-- **Cloud & Serverless:** Resilient architectures on AWS (Lambda, SQS, EC2, S3, RDS) and the Cloudflare ecosystem (Workers, R2, Queues, Pipelines).
-- **Infrastructure & Ops:** Automated scaling and security with Pulumi (IaC), Docker, and GitHub Actions.
-- **Architectural Patterns:** Event-Driven Architecture (EDA), Microservices, Backend-for-Frontend (BFF), and Headless Architecture.
-- **System Capabilities:** Edge Computing, Multi-tenant SaaS environments, and High Availability (HA) design.
-- **Protocols & APIs:** RESTful APIs, GraphQL orchestration, and WebSockets.
-- **Backend & Systems:** NestJS, TypeScript, Laravel, Rust, Go, PostgreSQL, SQLite, MySQL.
-- **Frontend:** Svelte, Next.js, Nuxt.js, Vue.js, Tailwind CSS, and HTMX.
+### Personal projects
 
-### Recognition & Experience
-* 9+ years of experience designing complex distributed systems.
-* Co-founder & Lead Developer at Pollux LTDA.
-* Sr. Engineer and Cloud Architect focused on high-traffic B2B solutions.
+- [**vuex-pinia-migration-tool**](https://github.com/fdbiondi/vuex-pinia-migration-tool) (Go): CLI that converts Vuex stores to Pinia.
+- [**reports-api-be**](https://github.com/fdbiondi/reports-api-be) (Rust): HTTP API with retry-safe writes, unified errors and concurrency tests.
 
-### How to reach me
-* **LinkedIn:** [linkedin.com/in/fdbiondi](https://www.linkedin.com/in/fdbiondi/)
-* **Email:** fdbion@gmail.com
+I also use personal projects to explore Rust, from CLI tools to games with Bevy.
+
+### Contact
+
+- [linkedin.com/in/fdbiondi](https://www.linkedin.com/in/fdbiondi/)
+- fdbion@gmail.com
